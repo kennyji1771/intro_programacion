@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.5, user-scalable=yes">
-    <title>Fundamentos de Ingeniería Informática · Analogía Biológica · AADDNN</title>
+    <title>Ingeniería Informática Vital · Analogía Biológica</title>
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%231e3a8a'/%3E%3Cpath fill='%2300ff9d' d='M50 25 L65 45 L55 45 L55 65 L45 65 L45 45 L35 45 Z'/%3E%3C/svg%3E">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -123,39 +123,6 @@
             background: #00b4d8;
             transform: scale(1.05);
         }
-        .intro-block {
-            background: rgba(255,255,255,0.85);
-            backdrop-filter: blur(8px);
-            border-radius: 2.5rem;
-            padding: 2.2rem;
-            margin-bottom: 3rem;
-            border: 1px solid #c7d2fe;
-            box-shadow: 0 20px 35px -8px rgba(0,0,0,0.1);
-        }
-        .intro-block h2 {
-            font-size: 2rem;
-            font-weight: 700;
-            color: #0f2b4b;
-            margin-bottom: 1.5rem;
-            display: flex;
-            align-items: center;
-            gap: 0.8rem;
-        }
-        .badge-row {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 1.5rem;
-            margin: 1.8rem 0;
-        }
-        .badge-item {
-            background: #dbeafe;
-            border-radius: 3rem;
-            padding: 0.6rem 1.5rem;
-            font-weight: 600;
-            color: #1e3a8a;
-            font-size: 1rem;
-            box-shadow: 0 4px 6px -2px #b3c5ff;
-        }
         .main-layout {
             display: flex;
             gap: 2rem;
@@ -250,7 +217,6 @@
         .mensaje-error { background: #f8d7da; color: #721c24; }
         .mensaje-info { background: #d1ecf1; color: #0c5460; }
         .oculto { display: none; }
-        .hidden { display: none; }
         .grid-2 {
             display: grid;
             grid-template-columns: repeat(2, 1fr);
@@ -412,8 +378,6 @@
             </div>
             <nav class="nav">
                 <button id="profileBtn"><i class="fas fa-user-circle"></i> Mi perfil</button>
-                <button id="attendanceBtn"><i class="fas fa-check-circle"></i> Asistencia</button>
-                <button id="adminBtn"><i class="fas fa-user-cog"></i> Admin</button>
                 <button id="darkModeToggle"><i class="fas fa-moon"></i> Modo oscuro</button>
                 <a href="#inicio"><i class="fas fa-rocket"></i> Inicio</a>
                 <a href="#clase"><i class="fas fa-book-open"></i> Clase</a>
@@ -421,42 +385,8 @@
             </nav>
         </header>
 
-        <section id="verificationSection" class="intro-block">
-            <h2><i class="fas fa-shield-alt"></i> Acceso al Aula Vital</h2>
-            <p style="font-size:1.2rem; margin-bottom:1.5rem;">Ingresa tu cédula para comenzar el viaje de descubrimiento biológico-digital.</p>
-            <div class="badge-row">
-                <span class="badge-item"><i class="fas fa-id-card"></i> Cédula</span>
-                <span class="badge-item"><i class="fas fa-arrow-right"></i> Acceder</span>
-            </div>
-            <div style="display: flex; flex-direction: column; align-items: center; gap: 1rem;">
-                <div style="position:relative; width:100%; max-width:300px;">
-                    <input type="text" id="cedulaInput" placeholder="Número de cédula" style="text-align: center;">
-                </div>
-                <div id="verificationStatus" class="mensaje-info" style="display:none;"></div>
-                <button type="button" id="registerDirectBtn" class="btn-submit" style="display:none; width: auto; padding: 0.8rem 2rem;"><i class="fas fa-user-plus"></i> Completar perfil</button>
-            </div>
-        </section>
-
-        <div id="registrationSection" class="oculto">
-            <section class="intro-block">
-                <h2>📚 Completa tu perfil académico</h2>
-                <div class="grid-2">
-                    <div class="field"><label>Nombres *</label><input type="text" id="nombres"></div>
-                    <div class="field"><label>Apellidos *</label><input type="text" id="apellidos"></div>
-                </div>
-                <div class="grid-2">
-                    <div class="field"><label>Núcleo *</label><select id="nucleo"><option value="La Floresta">La Floresta</option><option value="Altagracia">Altagracia</option></select></div>
-                    <div class="field"><label>PNF *</label><select id="pnf"><option value="Ingeniería Informática">Ingeniería Informática</option></select></div>
-                </div>
-                <div class="grid-2">
-                    <div class="field"><label>Trayecto *</label><select id="trayecto"><option value="Fundamentos de Ingeniería Informática Vital">Fundamentos de Ingeniería Informática Vital</option></select></div>
-                    <div class="field"><label>Semestre *</label><select id="semestre"><option value="I">I</option><option value="II">II</option></select></div>
-                </div>
-                <button id="registerUserBtn" class="btn-submit">Guardar y acceder</button>
-            </section>
-        </div>
-
-        <div id="contenidoPrincipal" class="oculto">
+        <!-- Contenido principal directo -->
+        <div id="contenidoPrincipal">
             <div class="main-layout">
                 <div class="sidebar">
                     <h3><i class="fas fa-sitemap"></i> Índice de Módulos</h3>
@@ -476,11 +406,8 @@
         <button class="close-drawer" id="closeDrawerBtn">&times;</button>
         <h3><i class="fas fa-user-graduate"></i> Mi perfil</h3>
         <div class="user-info" id="drawerUserInfo">
-            <p><i class="fas fa-id-card"></i> <strong>Cédula:</strong> <span id="drawerCedula">-</span></p>
-            <p><i class="fas fa-user"></i> <strong>Nombre:</strong> <span id="drawerNombre">-</span></p>
-            <p><i class="fas fa-university"></i> <strong>PNF:</strong> <span id="drawerPnf">-</span></p>
-            <p><i class="fas fa-route"></i> <strong>Trayecto:</strong> <span id="drawerTrayecto">-</span></p>
-            <p><i class="fas fa-calendar-alt"></i> <strong>Semestre:</strong> <span id="drawerSemestre">-</span></p>
+            <p><i class="fas fa-id-card"></i> <strong>Usuario:</strong> Invitado</p>
+            <p><i class="fas fa-chart-line"></i> <strong>Progreso:</strong> <span id="progresoStats">0%</span></p>
         </div>
     </div>
 
@@ -1076,19 +1003,9 @@
   ]
 };
 
-        // ======================== LÓGICA DE LA APLICACIÓN ========================
-        let usuarioActual = { cedula: '', nombres: '', apellidos: '', nucleo: '', pnf: '', trayecto: '', semestre: '' };
+        // ======================== LÓGICA SIN LOGIN ========================
         let progresoUsuario = {};
         let temaSeleccionado = null;
-
-        function mostrarMensaje(texto, tipo, elementoId = 'verificationStatus') {
-            const div = document.getElementById(elementoId);
-            if (!div) return;
-            div.style.display = 'block';
-            div.className = `mensaje-${tipo}`;
-            div.innerHTML = `<i class="fas fa-${tipo === 'exito' ? 'check-circle' : tipo === 'error' ? 'times-circle' : 'info-circle'}"></i> ${texto}`;
-            setTimeout(() => div.style.display = 'none', 4000);
-        }
 
         function mostrarToast(mensaje) {
             const toast = document.getElementById('toast');
@@ -1098,29 +1015,26 @@
             setTimeout(() => toast.style.display = 'none', 3000);
         }
 
-        function actualizarDrawer() {
-            document.getElementById('drawerCedula').innerText = usuarioActual.cedula || '-';
-            document.getElementById('drawerNombre').innerText = `${usuarioActual.nombres || ''} ${usuarioActual.apellidos || ''}`.trim() || 'Por completar';
-            document.getElementById('drawerPnf').innerText = usuarioActual.pnf || 'Ingeniería Informática';
-            document.getElementById('drawerTrayecto').innerText = usuarioActual.trayecto || 'Fundamentos';
-            document.getElementById('drawerSemestre').innerText = usuarioActual.semestre || 'I';
+        function actualizarProgresoStats() {
+            const total = document.querySelectorAll('.tema-item').length;
+            const completados = Object.keys(progresoUsuario).length;
+            const porcentaje = total ? Math.round((completados / total) * 100) : 0;
+            document.getElementById('progresoStats').innerText = `${porcentaje}% (${completados}/${total})`;
         }
 
-        function cargarProgresoLocal(cedula) {
-            const key = `progreso_${cedula}`;
-            const guardado = localStorage.getItem(key);
+        function cargarProgresoLocal() {
+            const guardado = localStorage.getItem('progreso_anonimo');
             progresoUsuario = guardado ? JSON.parse(guardado) : {};
         }
 
         function guardarProgresoLocal() {
-            if (!usuarioActual.cedula) return;
-            const key = `progreso_${usuarioActual.cedula}`;
-            localStorage.setItem(key, JSON.stringify(progresoUsuario));
+            localStorage.setItem('progreso_anonimo', JSON.stringify(progresoUsuario));
+            actualizarProgresoStats();
         }
 
         function marcarTemaCompletado(tema, puntaje = null) {
             if (progresoUsuario[tema.id]) {
-                mostrarMensaje('Este tema ya estaba completado', 'info');
+                mostrarToast('Tema ya completado');
                 return;
             }
             progresoUsuario[tema.id] = true;
@@ -1178,6 +1092,7 @@
                 ul.appendChild(liSem);
             });
             contenedor.appendChild(ul);
+            actualizarProgresoStats();
         }
 
         function getPrimerTema() {
@@ -1232,78 +1147,21 @@
             }
             if (contenido.quiz) {
                 const quizData = contenido.quiz;
-                document.getElementById('responderQuiz')?.addEventListener('click', () => {
-                    const seleccion = document.querySelector('input[name="quiz"]:checked');
-                    if (!seleccion) { alert('Selecciona una respuesta'); return; }
-                    const respuesta = parseInt(seleccion.value);
-                    if (respuesta === quizData.correcta) {
-                        document.getElementById('feedbackQuiz').innerHTML = `<span style="color:green;">✅ ${quizData.feedback || '¡Correcto!'}</span>`;
-                        if (!progresoUsuario[tema.id]) marcarTemaCompletado(tema, 100);
-                    } else {
-                        document.getElementById('feedbackQuiz').innerHTML = `<span style="color:red;">❌ Incorrecto. ${quizData.feedback || 'Inténtalo de nuevo.'}</span>`;
-                    }
-                });
+                const responderBtn = document.getElementById('responderQuiz');
+                if (responderBtn) {
+                    responderBtn.addEventListener('click', () => {
+                        const seleccion = document.querySelector('input[name="quiz"]:checked');
+                        if (!seleccion) { alert('Selecciona una respuesta'); return; }
+                        const respuesta = parseInt(seleccion.value);
+                        if (respuesta === quizData.correcta) {
+                            document.getElementById('feedbackQuiz').innerHTML = `<span style="color:green;">✅ ${quizData.feedback || '¡Correcto!'}</span>`;
+                            if (!progresoUsuario[tema.id]) marcarTemaCompletado(tema, 100);
+                        } else {
+                            document.getElementById('feedbackQuiz').innerHTML = `<span style="color:red;">❌ Incorrecto. ${quizData.feedback || 'Inténtalo de nuevo.'}</span>`;
+                        }
+                    });
+                }
             }
-        }
-
-        function cargarEstructuraYMostrar() {
-            construirArbol();
-            const primerTema = getPrimerTema();
-            if (primerTema) mostrarTema(primerTema.tema, primerTema.clase, primerTema.semestre, primerTema.trayecto);
-        }
-
-        function autoVerifyCedula(cedula) {
-            const statusDiv = document.getElementById('verificationStatus');
-            const registerBtn = document.getElementById('registerDirectBtn');
-            if (!cedula || cedula.length < 6) {
-                if (statusDiv) statusDiv.style.display = 'none';
-                if (registerBtn) registerBtn.style.display = 'none';
-                return;
-            }
-            const userKey = `user_${cedula}`;
-            const userData = localStorage.getItem(userKey);
-            if (userData) {
-                const user = JSON.parse(userData);
-                usuarioActual = user;
-                actualizarDrawer();
-                cargarProgresoLocal(cedula);
-                mostrarMensaje(`Bienvenido ${usuarioActual.nombres || usuarioActual.cedula}`, 'exito');
-                setTimeout(() => {
-                    document.getElementById('verificationSection').classList.add('hidden');
-                    document.getElementById('contenidoPrincipal').classList.remove('oculto');
-                    cargarEstructuraYMostrar();
-                }, 1200);
-            } else {
-                statusDiv.className = 'mensaje-info';
-                statusDiv.innerHTML = '<i class="fas fa-info-circle"></i> Usuario no registrado. Completa tu perfil.';
-                statusDiv.style.display = 'block';
-                registerBtn.style.display = 'inline-block';
-                usuarioActual.cedula = cedula;
-            }
-        }
-
-        function registrarUsuarioLocal() {
-            const cedula = usuarioActual.cedula;
-            const nombres = document.getElementById('nombres').value.trim();
-            const apellidos = document.getElementById('apellidos').value.trim();
-            const nucleo = document.getElementById('nucleo').value;
-            const pnf = document.getElementById('pnf').value;
-            const trayecto = document.getElementById('trayecto').value;
-            const semestre = document.getElementById('semestre').value;
-            if (!cedula || !nombres || !apellidos || !nucleo || !pnf || !trayecto || !semestre) {
-                mostrarMensaje('Por favor completa todos los campos', 'error');
-                return;
-            }
-            const nuevoUsuario = { cedula, nombres, apellidos, nucleo, pnf, trayecto, semestre };
-            localStorage.setItem(`user_${cedula}`, JSON.stringify(nuevoUsuario));
-            usuarioActual = nuevoUsuario;
-            actualizarDrawer();
-            progresoUsuario = {};
-            guardarProgresoLocal();
-            mostrarToast('Registro exitoso. Cargando contenido...');
-            document.getElementById('registrationSection').classList.add('oculto');
-            document.getElementById('contenidoPrincipal').classList.remove('oculto');
-            cargarEstructuraYMostrar();
         }
 
         function initDarkMode() {
@@ -1331,42 +1189,13 @@
             closeDrawer();
         }
 
-        function initModals() {
-            const attendanceBtn = document.getElementById('attendanceBtn');
-            attendanceBtn.addEventListener('click', () => {
-                if (!usuarioActual.cedula) {
-                    mostrarMensaje('Debes iniciar sesión primero', 'error');
-                    return;
-                }
-                alert('⚠️ La funcionalidad de asistencia está desactivada en esta versión estática. Los registros se guardan localmente.');
-            });
-            const adminBtn = document.getElementById('adminBtn');
-            adminBtn.addEventListener('click', () => {
-                alert('⚠️ Panel de administración desactivado en versión sin backend. Para gestionar el curso, edita directamente el archivo HTML.');
-            });
-        }
-
         document.addEventListener('DOMContentLoaded', () => {
             initDarkMode();
             initDrawer();
-            initModals();
-
-            const cedulaInput = document.getElementById('cedulaInput');
-            cedulaInput.addEventListener('input', (e) => {
-                e.target.value = e.target.value.replace(/[^0-9]/g, '');
-                autoVerifyCedula(e.target.value);
-            });
-
-            document.getElementById('registerDirectBtn').addEventListener('click', () => {
-                if (!usuarioActual.cedula) {
-                    mostrarMensaje('Ingresa una cédula primero', 'error');
-                    return;
-                }
-                document.getElementById('verificationSection').classList.add('hidden');
-                document.getElementById('registrationSection').classList.remove('oculto');
-            });
-
-            document.getElementById('registerUserBtn').addEventListener('click', registrarUsuarioLocal);
+            cargarProgresoLocal();
+            construirArbol();
+            const primerTema = getPrimerTema();
+            if (primerTema) mostrarTema(primerTema.tema, primerTema.clase, primerTema.semestre, primerTema.trayecto);
         });
     </script>
 </body>
