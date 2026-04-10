@@ -1,0 +1,587 @@
+{
+  "pnf": "Ingeniería Informática Vital",
+  "trayectos": [
+    {
+      "id": "vital",
+      "titulo": "Fundamentos de Ingeniería Informática: Analogía Biológica y Paradigmas Emergentes",
+      "nivel": "Técnico Universitario Superior",
+      "duracion": "2 Semestres",
+      "semestres": [
+        {
+          "id": "sem1",
+          "titulo": "Semestre I: La Célula de la Computación (Fundamentos)",
+          "filosofia": "De la biología a la lógica digital",
+          "clases": [
+            {
+              "id": "clase1",
+              "titulo": "Módulo 1: Variables y Tipos de Datos — La Célula y la Molécula de la Información",
+              "descripcion": "La variable como unidad mínima de estado; tipos primitivos como moléculas; arrays y objetos como tejidos.",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "t1_1",
+                  "titulo": "Variables: células con identidad",
+                  "contenido": {
+                    "texto": "Una variable es una célula: tiene un nombre, un tipo y un valor. En biología, cada célula almacena información (ADN) y mantiene un estado (homeostasis). En programación, una variable guarda un dato que puede cambiar durante la ejecución. Por ejemplo, `int glucosaSangre = 90;` es análogo a la concentración de glucosa en la sangre en un momento dado.",
+                    "imagen": "",
+                    "audio": "",
+                    "video": "",
+                    "quiz": null
+                  },
+                  "consideraciones": [
+                    "Comprender la analogía célula-variable facilita la abstracción de la memoria.",
+                    "Los tipos primitivos (int, float, boolean) son moléculas elementales."
+                  ],
+                  "resumenArbol": "VARIABLE\n│\n├── CÉLULA\n│   ├── Nombre → identificador\n│   ├── Tipo → primitivo (molécula)\n│   └── Valor → estado actual\n├── ESTADO\n│   ├── Mutabilidad → cambio controlado\n│   └── Ciclo de vida → nace, se modifica, muere\n└── MEMORIA\n    ├── Asignación → espacio en RAM\n    └── Referencia → dirección simbólica"
+                },
+                {
+                  "id": "t1_2",
+                  "titulo": "Arrays: tejido celular",
+                  "contenido": {
+                    "texto": "Un array es una colección ordenada de elementos del mismo tipo, análogo a un tejido biológico donde células similares se agrupan para formar una estructura funcional. Ejemplo: `int[] presionArterial = {120, 80, 110};` representa una serie de mediciones.",
+                    "imagen": "",
+                    "audio": "",
+                    "video": "",
+                    "quiz": null
+                  },
+                  "consideraciones": [
+                    "El índice del array es como la posición de una célula en un tejido.",
+                    "Los arrays multidimensionales son como tejidos estratificados."
+                  ],
+                  "resumenArbol": "ARRAY\n│\n├── TEJIDO\n│   ├── Homogeneidad → mismo tipo\n│   ├── Orden → índice secuencial\n│   └── Longitud → número de células\n├── ACCESO\n│   ├── Directo → por posición\n│   └── Iteración → bucle\n└── OPERACIONES\n    ├── Lectura\n    └── Escritura"
+                },
+                {
+                  "id": "t1_3",
+                  "titulo": "Objetos: células especializadas",
+                  "contenido": {
+                    "texto": "Un objeto es una célula especializada que contiene atributos (propiedades) y métodos (comportamientos). Por ejemplo, una neurona tiene un potencial de membrana (atributo) y la capacidad de transmitir un impulso (método).",
+                    "imagen": "",
+                    "audio": "",
+                    "video": "",
+                    "quiz": null
+                  },
+                  "consideraciones": [
+                    "Los objetos modelan entidades del mundo real con estado y comportamiento.",
+                    "Encapsulación: los detalles internos de la célula están ocultos."
+                  ],
+                  "resumenArbol": "OBJETO\n│\n├── CÉLULA ESPECIALIZADA\n│   ├── Atributos → propiedades\n│   ├── Métodos → funciones\n│   └── Encapsulación → membrana\n├── INSTANCIA\n│   ├── Creación → new\n│   └── Identidad → referencia única\n└── INTERACCIÓN\n    ├── Mensajes → llamadas a métodos\n    └── Estado → mutable"
+                }
+              ]
+            },
+            {
+              "id": "clase2",
+              "titulo": "Módulo 2: Condicionales (if/else) — Reflejos y Homeostasis",
+              "descripcion": "Los condicionales como mecanismos de decisión biológica: reflejos, termorregulación y homeostasis.",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "t2_1",
+                  "titulo": "Reflejos: condicionales automáticos",
+                  "contenido": {
+                    "texto": "Un reflejo es una respuesta automática e involuntaria a un estímulo. En programación, un `if` evalúa una condición y ejecuta un bloque de código si se cumple, igual que el reflejo patelar (golpe en la rodilla produce extensión de la pierna).",
+                    "imagen": "",
+                    "audio": "",
+                    "video": "",
+                    "quiz": null
+                  },
+                  "consideraciones": [
+                    "El `else` representa la respuesta alternativa cuando la condición es falsa.",
+                    "Las condiciones booleanas son como la presencia o ausencia de un estímulo."
+                  ],
+                  "resumenArbol": "CONDICIONAL\n│\n├── REFLEJO\n│   ├── Estímulo → condición\n│   ├── Respuesta → bloque if\n│   └── Alternativa → else\n├── HOMEOSTASIS\n│   ├── Sensor → comparación\n│   ├── Control → lógica\n│   └── Efectuador → acción\n└── DECISIÓN\n    ├── Binaria → verdadero/falso\n    └── Anidada → if-else if"
+                },
+                {
+                  "id": "t2_2",
+                  "titulo": "Termorregulación: condicionales en la homeostasis",
+                  "contenido": {
+                    "texto": "El cuerpo mantiene su temperatura mediante condicionales: si la temperatura sube, se activa la sudoración; si baja, se activa el tiritar. En programación, usamos `if (temperatura > 37) { sudar(); } else if (temperatura < 36) { tiritar(); } else { normal(); }`.",
+                    "imagen": "",
+                    "audio": "",
+                    "video": "",
+                    "quiz": null
+                  },
+                  "consideraciones": [
+                    "Los rangos de tolerancia son similares a los márgenes de error en las comparaciones.",
+                    "Múltiples condiciones se pueden combinar con operadores lógicos (AND, OR)."
+                  ],
+                  "resumenArbol": "TERMORREGULACIÓN\n│\n├── SENSOR\n│   ├── Temperatura actual\n│   └── Umbrales\n├── LÓGICA\n│   ├── > umbral → sudor\n│   ├── < umbral → tiritar\n│   └── normal → mantener\n└── EFECTOR\n    ├── Sudoración\n    ├── Vasoconstricción\n    └── Escalofrío"
+                }
+              ]
+            },
+            {
+              "id": "clase3",
+              "titulo": "Módulo 3: Bucles (for, while) — Ritmos Biológicos y Homeostasis Dinámica",
+              "descripcion": "Los bucles como ritmos naturales: respiración, latido cardíaco, ciclos circadianos.",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "t3_1",
+                  "titulo": "Respiración: el bucle while",
+                  "contenido": {
+                    "texto": "La respiración es un bucle que se repite mientras el organismo esté vivo: `while (vivo) { inhalar(); exhalar(); }`. En programación, el `while` ejecuta un bloque mientras una condición sea verdadera.",
+                    "imagen": "",
+                    "audio": "",
+                    "video": "",
+                    "quiz": null
+                  },
+                  "consideraciones": [
+                    "El riesgo de un bucle infinito equivale a una respiración que nunca termina (asfixia).",
+                    "La condición de salida debe actualizarse dentro del bucle."
+                  ],
+                  "resumenArbol": "BUCLE WHILE\n│\n├── RESPIRACIÓN\n│   ├── Condición → vivo\n│   ├── Cuerpo → inhalar/exhalar\n│   └── Iteración → cada ciclo\n├── CONTROL\n│   ├── Entrada → evaluación\n│   ├── Salida → condición falsa\n│   └── Riesgo → infinito\n└── APLICACIONES\n    ├── Lectura de sensores\n    └── Procesos continuos"
+                },
+                {
+                  "id": "t3_2",
+                  "titulo": "Latido cardíaco: el bucle for",
+                  "contenido": {
+                    "texto": "El corazón late aproximadamente 100,000 veces al día. Un bucle `for` es ideal para un número conocido de repeticiones: `for (int latido = 1; latido <= 100000; latido++) { contraer(); relajar(); }`.",
+                    "imagen": "",
+                    "audio": "",
+                    "video": "",
+                    "quiz": null
+                  },
+                  "consideraciones": [
+                    "El `for` compacta inicialización, condición e incremento.",
+                    "Se usa cuando se conoce el número exacto de iteraciones."
+                  ],
+                  "resumenArbol": "BUCLE FOR\n│\n├── LATIDO\n│   ├── Inicialización → primer latido\n│   ├── Condición → hasta límite\n│   └── Incremento → siguiente latido\n├── COMPONENTES\n│   ├── Contador\n│   ├── Límite\n│   └── Paso\n└── USO TÍPICO\n    ├── Recorrer arrays\n    └── Repeticiones fijas"
+                }
+              ]
+            },
+            {
+              "id": "clase4",
+              "titulo": "Módulo 4: Funciones y Procedimientos — Actos Fisiológicos",
+              "descripcion": "Las funciones como órganos o actos: reciben entrada, procesan y devuelven salida.",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "t4_1",
+                  "titulo": "Digestión: función con parámetros y retorno",
+                  "contenido": {
+                    "texto": "La digestión recibe alimento (parámetros), lo procesa (cuerpo de la función) y devuelve nutrientes (valor de retorno). En programación: `nutrientes digerir(alimento) { ... return nutrientes; }`.",
+                    "imagen": "",
+                    "audio": "",
+                    "video": "",
+                    "quiz": null
+                  },
+                  "consideraciones": [
+                    "Las funciones encapsulan comportamiento reutilizable.",
+                    "Los parámetros son como los ingredientes; el retorno es el resultado."
+                  ],
+                  "resumenArbol": "FUNCIÓN\n│\n├── DIGESTIÓN\n│   ├── Parámetros → alimento\n│   ├── Cuerpo → procesamiento\n│   └── Retorno → nutrientes\n├── REUTILIZACIÓN\n│   ├── Llamada múltiple\n│   └── Sin efectos secundarios\n└── ÁMBITO\n    ├── Variables locales\n    └── Alcance limitado"
+                },
+                {
+                  "id": "t4_2",
+                  "titulo": "Sinapsis neuronal: funciones como comunicación",
+                  "contenido": {
+                    "texto": "Una sinapsis es una función que recibe un impulso eléctrico (parámetro) y libera neurotransmisores (efecto). En programación, una función puede tener efectos laterales, como modificar una variable global o imprimir en pantalla.",
+                    "imagen": "",
+                    "audio": "",
+                    "video": "",
+                    "quiz": null
+                  },
+                  "consideraciones": [
+                    "Las funciones puras (sin efectos laterales) son como reflejos predecibles.",
+                    "La sobrecarga de funciones permite mismo nombre, diferentes parámetros."
+                  ],
+                  "resumenArbol": "SINAPSIS\n│\n├── COMUNICACIÓN\n│   ├── Entrada → impulso\n│   ├── Procesamiento → integración\n│   └── Salida → neurotransmisores\n├── EFECTOS LATERALES\n│   ├── Modificación de estado\n│   └── Interacción con entorno\n└── RECURSIVIDAD\n    ├── Llamada a sí misma\n    └── Iteración natural"
+                }
+              ]
+            },
+            {
+              "id": "clase5",
+              "titulo": "Módulo 5: Estructuras de Datos — Organización de Tejidos y Órganos",
+              "descripcion": "Pilas, colas, árboles y grafos como sistemas biológicos organizados.",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "t5_1",
+                  "titulo": "Pila (LIFO): contracción muscular",
+                  "contenido": {
+                    "texto": "La contracción muscular sigue un orden de último en entrar, primero en ejecutarse (LIFO): el último impulso nervioso es el primero que produce la contracción. Una pila en programación funciona igual: `push` añade, `pop` elimina el último agregado.",
+                    "imagen": "",
+                    "audio": "",
+                    "video": "",
+                    "quiz": null
+                  },
+                  "consideraciones": [
+                    "Las pilas se usan en el manejo de llamadas a funciones (pila de ejecución).",
+                    "El deshacer (undo) en editores se implementa con una pila."
+                  ],
+                  "resumenArbol": "PILA (LIFO)\n│\n├── MÚSCULO\n│   ├── Contracción → pop\n│   ├── Relajación → push\n│   └── Orden → inverso\n├── OPERACIONES\n│   ├── Apilar → push\n│   ├── Desapilar → pop\n│   └── Cima → top\n└── APLICACIONES\n    ├── Deshacer\n    ├── Evaluación de expresiones\n    └── Recursividad"
+                },
+                {
+                  "id": "t5_2",
+                  "titulo": "Cola (FIFO): flujo sanguíneo",
+                  "contenido": {
+                    "texto": "La sangre fluye por los capilares en orden de llegada: el primer glóbulo rojo que entra es el primero en entregar oxígeno (FIFO). Una cola en programación se usa para tareas en espera, como la impresión de documentos.",
+                    "imagen": "",
+                    "audio": "",
+                    "video": "",
+                    "quiz": null
+                  },
+                  "consideraciones": [
+                    "Las colas son fundamentales en sistemas de mensajería y gestión de procesos.",
+                    "La prioridad puede alterar el orden (cola de prioridad)."
+                  ],
+                  "resumenArbol": "COLA (FIFO)\n│\n├── SANGRE\n│   ├── Encolar → push\n│   ├── Desencolar → pop\n│   └── Orden → llegada\n├── OPERACIONES\n│   ├── Enqueue → añadir al final\n│   ├── Dequeue → extraer del frente\n│   └── Frente → peek\n└── APLICACIONES\n    ├── Buffers\n    ├── Planificación de procesos\n    └── Colas de impresión"
+                },
+                {
+                  "id": "t5_3",
+                  "titulo": "Árbol: jerarquía taxonómica",
+                  "contenido": {
+                    "texto": "La clasificación biológica (Reino → Filo → Clase → Orden → Familia → Género → Especie) es un árbol. En programación, los árboles binarios se usan para búsqueda eficiente (árboles de búsqueda binaria).",
+                    "imagen": "",
+                    "audio": "",
+                    "video": "",
+                    "quiz": null
+                  },
+                  "consideraciones": [
+                    "Los árboles representan relaciones jerárquicas (directorio de archivos, estructura de una empresa).",
+                    "El recorrido puede ser en profundidad (DFS) o en anchura (BFS)."
+                  ],
+                  "resumenArbol": "ÁRBOL\n│\n├── TAXONOMÍA\n│   ├── Raíz → Reino\n│   ├── Nodos → categorías\n│   └── Hojas → especies\n├── TIPOS\n│   ├── Binario\n│   ├── AVL\n│   └── B\n├── RECORRIDOS\n│   ├── Preorden\n│   ├── Inorden\n│   └── Postorden\n└── APLICACIONES\n    ├── Bases de datos\n    ├── Compiladores\n    └── Algoritmos de búsqueda"
+                }
+              ]
+            },
+            {
+              "id": "clase6",
+              "titulo": "Módulo 6: Memoria y Almacenamiento — Jerarquías de la Memoria Biológica",
+              "descripcion": "Caché sensorial, RAM de trabajo, disco duro como memoria a largo plazo, ADN como firmware.",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "t6_1",
+                  "titulo": "Memoria sensorial (caché L1)",
+                  "contenido": {
+                    "texto": "La memoria sensorial retiene información por fracciones de segundo (lo que ves al parpadear). Es la caché de nivel 1 (L1) del cerebro: ultrarápida, pequeña y volátil.",
+                    "imagen": "",
+                    "audio": "",
+                    "video": "",
+                    "quiz": null
+                  },
+                  "consideraciones": [
+                    "La jerarquía de memoria optimiza velocidad vs. capacidad.",
+                    "La caché aprovecha la localidad temporal y espacial."
+                  ],
+                  "resumenArbol": "CACHÉ L1\n│\n├── SENSORIAL\n│   ├── Velocidad → muy alta\n│   ├── Capacidad → muy baja\n│   └── Volatilidad → instantánea\n├── LOCALIDAD\n│   ├── Temporal → datos recientes\n│   └── Espacial → datos adyacentes\n└── UBICACIÓN\n    ├── Dentro del núcleo\n    └── Registros"
+                },
+                {
+                  "id": "t6_2",
+                  "titulo": "Memoria RAM: memoria de trabajo",
+                  "contenido": {
+                    "texto": "La memoria de trabajo (lóbulo frontal) retiene información por minutos (ej. recordar un número mientras se calcula). Es la RAM: rápida, volátil, de capacidad media.",
+                    "imagen": "",
+                    "audio": "",
+                    "video": "",
+                    "quiz": null
+                  },
+                  "consideraciones": [
+                    "La RAM se direcciona por bytes y se accede aleatoriamente.",
+                    "La memoria virtual amplía la RAM usando el disco duro."
+                  ],
+                  "resumenArbol": "RAM\n│\n├── MEMORIA DE TRABAJO\n│   ├── Velocidad → alta\n│   ├── Capacidad → media\n│   └── Volatilidad → al apagar se pierde\n├── DIRECCIONAMIENTO\n│   ├── Celdas (bytes)\n│   └── Acceso aleatorio\n└── GESTIÓN\n    ├── Asignación dinámica\n    └── Recolección de basura"
+                },
+                {
+                  "id": "t6_3",
+                  "titulo": "Disco duro (SSD): memoria a largo plazo",
+                  "contenido": {
+                    "texto": "La memoria a largo plazo (hipocampo + corteza) almacena información por años. Es el disco duro o SSD: lento, gran capacidad, persistente.",
+                    "imagen": "",
+                    "audio": "",
+                    "video": "",
+                    "quiz": null
+                  },
+                  "consideraciones": [
+                    "El sistema de archivos organiza los datos en directorios y archivos.",
+                    "Los índices de base de datos son como marcadores epigenéticos para búsqueda rápida."
+                  ],
+                  "resumenArbol": "DISCO DURO (SSD)\n│\n├── MEMORIA LARGO PLAZO\n│   ├── Velocidad → baja\n│   ├── Capacidad → muy alta\n│   └── Persistencia → no volátil\n├── ORGANIZACIÓN\n│   ├── Archivos\n│   ├── Directorios\n│   └── Sistema de archivos\n└── ÍNDICES\n    ├── Búsqueda rápida\n    └── Epigenética digital"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sem2",
+          "titulo": "Semestre II: Sistemas, Redes y Evolución (Paradigmas Emergentes)",
+          "filosofia": "De los órganos al ecosistema digital",
+          "clases": [
+            {
+              "id": "clase7",
+              "titulo": "Módulo 7: Sistemas Operativos — El Sistema Nervioso Autónomo y Endocrino",
+              "descripcion": "El SO como sistema nervioso autónomo que gestiona recursos; llamadas al sistema como hormonas.",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "t7_1",
+                  "titulo": "Planificación de procesos: latido cardíaco del SO",
+                  "contenido": {
+                    "texto": "El planificador del sistema operativo decide qué proceso ejecutar, similar al sistema nervioso autónomo que regula el ritmo cardíaco sin intervención consciente.",
+                    "imagen": "",
+                    "audio": "",
+                    "video": "",
+                    "quiz": null
+                  },
+                  "consideraciones": [
+                    "Algoritmos de planificación: Round Robin, FIFO, Prioridades.",
+                    "El cambio de contexto es como la sístole y diástole."
+                  ],
+                  "resumenArbol": "SISTEMA OPERATIVO\n│\n├── SISTEMA NERVIOSO AUTÓNOMO\n│   ├── Gestión de recursos\n│   ├── Planificación de procesos\n│   └── Interrupciones\n├── LLAMADAS AL SISTEMA\n│   ├── Hormonas digitales\n│   └── API del kernel\n└── COMPONENTES\n    ├── Kernel\n    ├── Drivers\n    └── Interfaz de usuario"
+                },
+                {
+                  "id": "t7_2",
+                  "titulo": "Memoria virtual: homeostasis de la RAM",
+                  "contenido": {
+                    "texto": "La memoria virtual permite que un proceso use más memoria de la disponible físicamente, trasladando datos al disco. Es similar a la redistribución de recursos en el cuerpo cuando hay escasez de glucosa.",
+                    "imagen": "",
+                    "audio": "",
+                    "video": "",
+                    "quiz": null
+                  },
+                  "consideraciones": [
+                    "El paginado y la segmentación son técnicas de asignación.",
+                    "La fragmentación es análoga a la acumulación de desechos celulares."
+                  ],
+                  "resumenArbol": "MEMORIA VIRTUAL\n│\n├── HOMEOSTASIS\n│   ├── Expansión más allá de RAM\n│   ├── Paginación\n│   └── Segmentación\n├── GESTIÓN\n│   ├── Tabla de páginas\n│   ├── Fallo de página\n│   └── Reemplazo (LRU, FIFO)\n└── BENEFICIOS\n    ├── Aislamiento entre procesos\n    └── Ejecución de programas grandes"
+                }
+              ]
+            },
+            {
+              "id": "clase8",
+              "titulo": "Módulo 8: Bases de Datos — La Memoria a Largo Plazo y los Sistemas de Almacenamiento",
+              "descripcion": "SQL como memoria relacional, NoSQL como memoria asociativa, índices como marcadores epigenéticos.",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "t8_1",
+                  "titulo": "SQL: memoria episódica y semántica",
+                  "contenido": {
+                    "texto": "Una base de datos SQL almacena información estructurada en tablas relacionadas, como la memoria episódica (hechos vividos) y la semántica (conceptos). Ejemplo: hospital con tablas de pacientes, médicos y citas.",
+                    "imagen": "",
+                    "audio": "",
+                    "video": "",
+                    "quiz": null
+                  },
+                  "consideraciones": [
+                    "Las claves primarias y foráneas establecen relaciones.",
+                    "Las consultas SQL son como la recuperación consciente de recuerdos."
+                  ],
+                  "resumenArbol": "BASE DE DATOS SQL\n│\n├── MEMORIA RELACIONAL\n│   ├── Tablas → entidades\n│   ├── Filas → registros\n│   └── Columnas → atributos\n├── OPERACIONES\n│   ├── SELECT → recuperar\n│   ├── INSERT → guardar\n│   ├── UPDATE → modificar\n│   └── DELETE → olvidar\n└── ÍNDICES\n    ├── Marcadores epigenéticos\n    └── Búsqueda acelerada"
+                },
+                {
+                  "id": "t8_2",
+                  "titulo": "NoSQL: memoria asociativa",
+                  "contenido": {
+                    "texto": "Las bases de datos NoSQL (documentales, clave-valor, grafos) modelan información no estructurada, como la memoria asociativa humana (un olor evoca un recuerdo).",
+                    "imagen": "",
+                    "audio": "",
+                    "video": "",
+                    "quiz": null
+                  },
+                  "consideraciones": [
+                    "MongoDB (documentos), Redis (clave-valor), Neo4j (grafos).",
+                    "Escalabilidad horizontal como el crecimiento de una colonia de bacterias."
+                  ],
+                  "resumenArbol": "NoSQL\n│\n├── MEMORIA ASOCIATIVA\n│   ├── Documentos → JSON\n│   ├── Clave-valor → diccionario\n│   └── Grafos → relaciones\n├── CARACTERÍSTICAS\n│   ├── Sin esquema fijo\n│   ├── Escalabilidad horizontal\n│   └── Alta disponibilidad\n└── APLICACIONES\n    ├── Redes sociales\n    ├── Carritos de compra\n    └── Análisis de grafos"
+                }
+              ]
+            },
+            {
+              "id": "clase9",
+              "titulo": "Módulo 9: Redes y Comunicaciones — El Ecosistema y la Sinapsis Colectiva",
+              "descripcion": "Internet como ecosistema global; protocolos como lenguaje común; API como sinapsis.",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "t9_1",
+                  "titulo": "Modelo OSI: capas de comunicación biológica",
+                  "contenido": {
+                    "texto": "El modelo OSI (7 capas) es análogo a la comunicación entre organismos: desde la señal eléctrica (física) hasta la aplicación (interacción social). Cada capa añade información, como los recubrimientos de mielina en los axones.",
+                    "imagen": "",
+                    "audio": "",
+                    "video": "",
+                    "quiz": null
+                  },
+                  "consideraciones": [
+                    "TCP/IP es el protocolo dominante en Internet (como el lenguaje humano).",
+                    "Los puertos son como receptores de membrana específicos."
+                  ],
+                  "resumenArbol": "REDES\n│\n├── ECOSISTEMA DIGITAL\n│   ├── Nodos → organismos\n│   ├── Enlaces → simbiosis\n│   └── Protocolos → lenguaje\n├── MODELO OSI\n│   ├── Física → electricidad\n│   ├── Enlace → tramas\n│   ├── Red → IP\n│   ├── Transporte → TCP/UDP\n│   ├── Sesión → diálogo\n│   ├── Presentación → formato\n│   └── Aplicación → HTTP\n└── SINAPSIS (API)\n    ├── Solicitud → neurotransmisor\n    ├── Respuesta → acción\n    └── Contrato → especificación"
+                },
+                {
+                  "id": "t9_2",
+                  "titulo": "Cliente-servidor: relación simbiótica",
+                  "contenido": {
+                    "texto": "En la simbiosis, dos organismos se benefician mutuamente. En computación, el cliente solicita un recurso y el servidor lo provee (ej. abeja-flor).",
+                    "imagen": "",
+                    "audio": "",
+                    "video": "",
+                    "quiz": null
+                  },
+                  "consideraciones": [
+                    "Las arquitecturas peer-to-peer son como redes de cooperación sin jerarquía.",
+                    "Las colas de mensajes (RabbitMQ) son como sistemas de comunicación neuronal."
+                  ],
+                  "resumenArbol": "CLIENTE-SERVIDOR\n│\n├── SIMBIOSIS\n│   ├── Cliente → solicita\n│   ├── Servidor → provee\n│   └── Intercambio → beneficio mutuo\n├── PROTOCOLOS\n│   ├── HTTP/HTTPS\n│   ├── WebSocket\n│   └── FTP\n└── ARQUITECTURAS\n    ├── Monolítica\n    ├── Microservicios\n    └── Sin servidor (serverless)"
+                }
+              ]
+            },
+            {
+              "id": "clase10",
+              "titulo": "Módulo 10: Programación Orientada a Objetos — Diferenciación Celular y Genética",
+              "descripcion": "Clases como células madre, herencia como diferenciación, polimorfismo como adaptación.",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "t10_1",
+                  "titulo": "Clases y objetos: célula madre y células especializadas",
+                  "contenido": {
+                    "texto": "Una clase es una célula madre: define un plan general. Un objeto es una célula especializada (neurona, hepatocito) que sigue ese plan pero con atributos concretos.",
+                    "imagen": "",
+                    "audio": "",
+                    "video": "",
+                    "quiz": null
+                  },
+                  "consideraciones": [
+                    "El constructor es como la señal que inicia la diferenciación.",
+                    "La encapsulación protege el interior de la célula."
+                  ],
+                  "resumenArbol": "POO\n│\n├── CÉLULA MADRE (CLASE)\n│   ├── Atributos → propiedades\n│   ├── Métodos → comportamientos\n│   └── Constructor → nacimiento\n├── OBJETO\n│   ├── Instancia única\n│   └── Estado propio\n└── ENCAPSULACIÓN\n    ├── Público → membrana permeable\n    ├── Privado → núcleo\n    └── Protegido → herencia"
+                },
+                {
+                  "id": "t10_2",
+                  "titulo": "Herencia y polimorfismo: diferenciación celular",
+                  "contenido": {
+                    "texto": "La herencia permite que una clase hija herede atributos y métodos de la clase padre, como una neurona desciende de una célula madre embrionaria. El polimorfismo permite que diferentes células respondan al mismo estímulo de manera específica (ej. contracción del corazón vs. del intestino).",
+                    "imagen": "",
+                    "audio": "",
+                    "video": "",
+                    "quiz": null
+                  },
+                  "consideraciones": [
+                    "La sobrescritura de métodos (override) es la especialización funcional.",
+                    "Las clases abstractas son como células madre parcialmente diferenciadas."
+                  ],
+                  "resumenArbol": "HERENCIA\n│\n├── DIFERENCIACIÓN\n│   ├── Clase padre → célula madre\n│   ├── Clase hija → célula especializada\n│   └── extends → herencia simple\n├── POLIMORFISMO\n│   ├── Mismo mensaje\n│   ├── Respuesta distinta\n│   └── Sobrescritura (override)\n└── INTERFAZ\n    ├── Contrato\n    └── Receptores de membrana"
+                }
+              ]
+            },
+            {
+              "id": "clase11",
+              "titulo": "Módulo 11: Patrones de Diseño — Arquitectura de Órganos y Soluciones Evolutivas",
+              "descripcion": "Patrones recurrentes en la naturaleza aplicados al software.",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "t11_1",
+                  "titulo": "Singleton: el corazón",
+                  "contenido": {
+                    "texto": "El corazón es una instancia única en el cuerpo. En programación, el patrón Singleton garantiza que una clase tenga solo una instancia y proporciona un punto de acceso global a ella.",
+                    "imagen": "",
+                    "audio": "",
+                    "video": "",
+                    "quiz": null
+                  },
+                  "consideraciones": [
+                    "Útil para recursos compartidos (configuración, conexión a base de datos).",
+                    "Puede introducir acoplamiento global."
+                  ],
+                  "resumenArbol": "SINGLETON\n│\n├── CORAZÓN\n│   ├── Única instancia\n│   ├── Acceso global\n│   └── Latido constante\n├── IMPLEMENTACIÓN\n│   ├── Constructor privado\n│   ├── Método estático getInstance\n│   └── Instancia estática\n└── USOS\n    ├── Logger\n    ├── Configuración\n    └── Pool de conexiones"
+                },
+                {
+                  "id": "t11_2",
+                  "titulo": "Observer: sistema nervioso",
+                  "contenido": {
+                    "texto": "El sistema nervioso notifica a todos los sensores cuando ocurre un estímulo (evento). El patrón Observer permite que un objeto (sujeto) notifique a una lista de observadores cuando cambia su estado.",
+                    "imagen": "",
+                    "audio": "",
+                    "video": "",
+                    "quiz": null
+                  },
+                  "consideraciones": [
+                    "Ampliamente usado en interfaces gráficas (eventos).",
+                    "Implementación de bus de eventos."
+                  ],
+                  "resumenArbol": "OBSERVER\n│\n├── SISTEMA NERVIOSO\n│   ├── Sujeto → estímulo\n│   ├── Observadores → sensores\n│   └── Notificación → evento\n├── COMPONENTES\n│   ├── Suscribir (attach)\n│   ├── Desuscribir (detach)\n│   └── Notificar (notify)\n└── APLICACIONES\n    ├── MVC (Modelo-Vista-Controlador)\n    ├── Manejo de eventos\n    └── Programación reactiva"
+                },
+                {
+                  "id": "t11_3",
+                  "titulo": "Factory: célula madre",
+                  "contenido": {
+                    "texto": "Una fábrica de objetos (Factory) crea instancias sin especificar la clase exacta, similar a una célula madre que produce diferentes tipos celulares según la necesidad.",
+                    "imagen": "",
+                    "audio": "",
+                    "video": "",
+                    "quiz": null
+                  },
+                  "consideraciones": [
+                    "Desacopla la creación del objeto de su uso.",
+                    "Útil para familias de objetos relacionados."
+                  ],
+                  "resumenArbol": "FACTORY\n│\n├── CÉLULA MADRE\n│   ├── Crea objetos especializados\n│   ├── Oculta la lógica de creación\n│   └── Devuelve interfaz común\n├── TIPOS\n│   ├── Simple Factory\n│   ├── Factory Method\n│   └── Abstract Factory\n└── VENTAJAS\n    ├── Desacoplamiento\n    └── Centralización"
+                }
+              ]
+            },
+            {
+              "id": "clase12",
+              "titulo": "Módulo 12: Arquitectura de Software y DevOps — Fisiología de Sistemas Complejos",
+              "descripcion": "Arquitectura como fisiología; DevOps como sistema inmunológico y endocrino; CI/CD como metabolismo continuo.",
+              "archivos": [],
+              "temas": [
+                {
+                  "id": "t12_1",
+                  "titulo": "Arquitectura de software: fisiología del sistema",
+                  "contenido": {
+                    "texto": "La arquitectura define cómo interactúan los componentes (órganos) para mantener la homeostasis del programa. Patrones como microservicios son análogos a órganos especializados que se comunican mediante APIs (sinapsis).",
+                    "imagen": "",
+                    "audio": "",
+                    "video": "",
+                    "quiz": null
+                  },
+                  "consideraciones": [
+                    "La escalabilidad es como el crecimiento muscular (hipertrofia).",
+                    "La resiliencia es la capacidad de recuperación del sistema inmune."
+                  ],
+                  "resumenArbol": "ARQUITECTURA DE SOFTWARE\n│\n├── FISIOLOGÍA\n│   ├── Componentes → órganos\n│   ├── Conectores → tejidos\n│   └── Flujo de datos → sangre\n├── ESTILOS\n│   ├── Monolítica → organismo simple\n│   ├── Microservicios → órganos independientes\n│   └── Event-driven → sistema nervioso\n└── ATRIBUTOS\n    ├── Escalabilidad\n    ├── Resiliencia\n    └── Mantenibilidad"
+                },
+                {
+                  "id": "t12_2",
+                  "titulo": "DevOps: sistema inmunológico y endocrino",
+                  "contenido": {
+                    "texto": "DevOps combina desarrollo (anabolismo) y operaciones (catabolismo). El sistema inmunológico monitorea la salud y combate errores; el sistema endocrino despliega cambios controlados (hormonas). CI/CD es el metabolismo continuo: integración y despliegue automáticos.",
+                    "imagen": "",
+                    "audio": "",
+                    "video": "",
+                    "quiz": null
+                  },
+                  "consideraciones": [
+                    "El monitoreo (observabilidad) es como los sensores corporales.",
+                    "La automatización de pruebas es como los reflejos inmunológicos."
+                  ],
+                  "resumenArbol": "DEVOPS\n│\n├── SISTEMA INMUNOLÓGICO\n│   ├── Monitoreo → salud\n│   ├── Alertas → síntomas\n│   └── Autocuración → reparación\n├── SISTEMA ENDOCRINO\n│   ├── Despliegue → hormona\n│   ├── Configuración → regulación\n│   └── Escalado → respuesta\n└── CI/CD\n    ├── Integración continua → metabolismo\n    ├── Entrega continua → circulación\n    └── Despliegue continuo → mitosis"
+                },
+                {
+                  "id": "t12_3",
+                  "titulo": "Tendencias 2026: Computación neuromórfica y IA agéntica",
+                  "contenido": {
+                    "texto": "La computadora neuromórfica BRIGHT (2026) emula neuronas con LEDs, reduciendo consumo energético. La IA agéntica convierte a los modelos en operadores autónomos, y las bases de datos vectoriales permiten memoria contextual. La biología sintética programa células vivas como si fueran software.",
+                    "imagen": "",
+                    "audio": "",
+                    "video": "",
+                    "quiz": null
+                  },
+                  "consideraciones": [
+                    "La máquina de Turing biológica podría programar la vida.",
+                    "La ingeniería de software se convertirá en orquestación de ecosistemas."
+                  ],
+                  "resumenArbol": "PARADIGMAS 2026+\n│\n├── COMPUTACIÓN NEUROMÓRFICA\n│   ├── LEDs → sinapsis\n│   ├── Eficiencia energética\n│   └── Plasticidad\n├── IA AGÉNTICA\n│   ├── Autonomía\n│   ├── Memoria contextual\n│   └── Razonamiento\n├── BASES DE DATOS VECTORIALES\n│   ├── Memoria episódica\n│   └── Búsqueda semántica\n└── BIOLOGÍA SINTÉTICA\n    ├── ADN como código\n    ├── Células como programas\n    └── Bioingeniería"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
